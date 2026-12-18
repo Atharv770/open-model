@@ -1,0 +1,44 @@
+[
+  {
+    "id": "openai/gpt-3.5-turbo-0613",
+    "name": "GPT-3.5 Turbo (0613)",
+    "provider": "OpenAI",
+    "status": "Legacy / Deprecated",
+    "contextWindow": 4096,
+    "maxOutputTokens": 4096,
+    "freeTierQuota": "N/A — check provider",
+    "isFree": false,
+    "codingOptimized": false,
+    "capabilities": ["Tool Calling"],
+    "releaseDate": "2023-06-13",
+    "docsUrl": "https://platform.openai.com/docs/models"
+  },
+  {
+    "id": "anthropic/claude-2.1",
+    "name": "Claude 2.1",
+    "provider": "Anthropic",
+    "status": "Legacy / Deprecated",
+    "contextWindow": 200000,
+    "maxOutputTokens": 4096,
+    "freeTierQuota": "N/A — check provider",
+    "isFree": false,
+    "codingOptimized": false,
+    "capabilities": ["Structured Output"],
+    "releaseDate": "2023-11-21",
+    "docsUrl": "https://docs.anthropic.com/en/docs/about-claude/models"
+  },
+  {
+    "id": "google/palm-2-codechat-bison",
+    "name": "PaLM 2 CodeChat Bison",
+    "provider": "Google",
+    "status": "Legacy / Deprecated",
+    "contextWindow": 8192,
+    "maxOutputTokens": 1024,
+    "freeTierQuota": "N/A — check provider",
+    "isFree": false,
+    "codingOptimized": true,
+    "capabilities": ["Structured Output"],
+    "releaseDate": "2023-05-10",
+    "docsUrl": "https://cloud.google.com/vertex-ai/docs"
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "opencode",
+    "name": "OpenCode",
+    "type": "CLI Agent",
+    "license": "MIT",
+    "freeTierDetails": "100% open-source terminal, desktop & editor coding agent with built-in free models.",
+    "supportedModels": "200+ providers (OpenRouter, Anthropic, OpenAI, Google, Ollama, local)",
+    "url": "https://opencode.ai",
+    "repoUrl": "https://github.com/opencode-ai/opencode"
+  },
+  {
+    "id": "openrouter-free",
+    "name": "OpenRouter Free Router",
+    "type": "API Router",
+    "license": "Proprietary (Free Tier)",
+    "freeTierDetails": "Use model ID `openrouter/free` to auto-route across zero-cost models supporting tool calling & vision.",
+    "supportedModels": "Dynamic pool of active :free models",
+    "url": "https://openrouter.ai/openrouter/free"
+  },
+  {
+    "id": "ollama",
+    "name": "Ollama",
+    "type": "Local Runner",
+    "license": "MIT",
+    "freeTierDetails": "Unlimited local inference on your own CPU/GPU with zero API costs or rate limits.",
+    "supportedModels": "Llama 4, DeepSeek R1, Qwen 2.5 Coder, Gemma 3, Mistral",
+    "url": "https://ollama.com",
+    "repoUrl": "https://github.com/ollama/ollama"
+  },
+  {
+    "id": "google-ai-studio",
+    "name": "Google AI Studio",
+    "type": "API Router",
+    "license": "Free Tier API",
+    "freeTierDetails": "Generous free API tier for Gemini Flash & Pro models with up to 1M context window.",
+    "supportedModels": "Gemini 2.5 Flash, Gemini 2.5 Pro, Gemma",
+    "url": "https://aistudio.google.com"
+  }
+]
