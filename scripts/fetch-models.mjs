@@ -29,10 +29,12 @@ async function main() {
 
       const providerRaw = m.id.split('/')[0] || 'Unknown';
       const provider = providerRaw.charAt(0).toUpperCase() + providerRaw.slice(1);
-      const isCoding = /coder|code|r1|claude|gemini|deepseek/i.test(m.id);
-      const hasVision = caps.includes('Vision');
-      const isImageGen = /flux|stable-diffusion|sdxl|dall-e|imagen/i.test(m.id);
-      const category = isImageGen ? 'image' : hasVision ? 'vision' : isCoding ? 'coding' : 'text';
+      const isCoding = /coder|code|codestral|devstral|starcoder|r1|deepseek/i.test(m.id);
+      const isDedicatedVision = /vl|vision|ocr|pixtral|llava|qvq|internvl/i.test(m.id);
+      const isImageGen =
+        m.architecture?.output_modalities?.includes('image') ||
+        /flux|stable-diffusion|sdxl|dall-e|imagen|seedream|recraft|gpt-image/i.test(m.id);
+      const category = isImageGen ? 'image' : isCoding ? 'coding' : isDedicatedVision ? 'vision' : 'text';
 
       return {
         id: m.id,
