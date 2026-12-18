@@ -226,7 +226,7 @@ export default function App() {
     return models
       .filter((m) => {
         if (filter === 'Text / Chat' && m.category !== 'text') return false;
-        if (filter === 'Coding' && m.category !== 'coding') return false;
+        if (filter === 'Coding' && !(m.category === 'coding' || m.codingOptimized)) return false;
         if (filter === 'Image Gen' && m.category !== 'image') return false;
         if (filter === 'Vision' && m.category !== 'vision') return false;
         if (filter === 'Free Tier' && !m.isFree) return false;
@@ -254,7 +254,7 @@ export default function App() {
     const counts: Record<FilterChip, number> = {
       All: models.length,
       'Text / Chat': models.filter((m) => m.category === 'text').length,
-      Coding: models.filter((m) => m.category === 'coding').length,
+      Coding: models.filter((m) => m.category === 'coding' || m.codingOptimized).length,
       'Image Gen': models.filter((m) => m.category === 'image').length,
       Vision: models.filter((m) => m.category === 'vision').length,
       'Free Tier': models.filter((m) => m.isFree).length,
