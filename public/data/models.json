@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-18T17:22:49.771Z",
+  "lastSynced": "2026-12-19T02:49:01.857Z",
   "models": [
     {
       "id": "~google/gemini-helium-latest",
@@ -42,6 +42,26 @@
       "docsUrl": "https://openrouter.ai/google/gemini-helium"
     },
     {
+      "id": "google/gemini-helium:batch",
+      "name": "Google: Gemini Helium (batch)",
+      "provider": "Google",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 65536,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Vision",
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-18",
+      "docsUrl": "https://openrouter.ai/google/gemini-helium:batch"
+    },
+    {
       "id": "mistralai/mistral-5-flash",
       "name": "Mistral: Mistral 5 Flash",
       "provider": "Mistralai",
@@ -80,6 +100,26 @@
       ],
       "releaseDate": "2026-12-17",
       "docsUrl": "https://openrouter.ai/mistralai/mistral-5-nano"
+    },
+    {
+      "id": "nex-agi/nex-ic",
+      "name": "Nex AGI: Nex-IC",
+      "provider": "Nex-agi",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 262144,
+      "maxOutputTokens": 235929,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Vision",
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-17",
+      "docsUrl": "https://openrouter.ai/nex-agi/nex-ic"
     },
     {
       "id": "google/lyria-4",
@@ -137,7 +177,7 @@
       "category": "coding",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 943718,
+      "maxOutputTokens": 393216,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": true,
@@ -163,7 +203,9 @@
       "codingOptimized": true,
       "capabilities": [
         "Vision",
-        "Reasoning"
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
       ],
       "releaseDate": "2026-12-14",
       "docsUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch"
@@ -175,7 +217,7 @@
       "category": "coding",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 943718,
+      "maxOutputTokens": 393216,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": true,
@@ -294,7 +336,7 @@
       "category": "text",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 65536,
+      "maxOutputTokens": 235929,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": false,
@@ -403,6 +445,25 @@
       "docsUrl": "https://openrouter.ai/amazon/ergo-1.0"
     },
     {
+      "id": "amazon/ergo-1.0:batch",
+      "name": "Amazon Ergo (batch)",
+      "provider": "Amazon",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 131072,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-01",
+      "docsUrl": "https://openrouter.ai/amazon/ergo-1.0:batch"
+    },
+    {
       "id": "amazon/ergo-1.0:tee",
       "name": "Amazon Ergo (TEE)",
       "provider": "Amazon",
@@ -437,26 +498,6 @@
       ],
       "releaseDate": "2026-12-01",
       "docsUrl": "https://openrouter.ai/scaledown/toolcall:free"
-    },
-    {
-      "id": "~google/gemini-hydrogen-latest",
-      "name": "Google: Gemini Hydrogen Latest",
-      "provider": "~google",
-      "category": "text",
-      "status": "New",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 65536,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-30",
-      "docsUrl": "https://openrouter.ai/~google/gemini-hydrogen-latest"
     },
     {
       "id": "~google/gemini-carbon-latest",
@@ -933,50 +974,9 @@
       "docsUrl": "https://openrouter.ai/tencent/hy4-flash"
     },
     {
-      "id": "qwen/qwen4-max",
-      "name": "Qwen: Qwen4 Max",
-      "provider": "Qwen",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 1000000,
-      "maxOutputTokens": 131072,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-16",
-      "docsUrl": "https://openrouter.ai/qwen/qwen4-max"
-    },
-    {
-      "id": "inclusionai/ling-3.2-flash",
-      "name": "inclusionAI: Ling 3.2 Flash",
-      "provider": "Inclusionai",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 262144,
-      "maxOutputTokens": 235929,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-13",
-      "docsUrl": "https://openrouter.ai/inclusionai/ling-3.2-flash"
-    },
-    {
       "id": "openai/gpt-3.5-turbo-0613",
       "name": "GPT-3.5 Turbo (0613)",
       "provider": "OpenAI",
-      "category": "text",
       "status": "Legacy / Deprecated",
       "contextWindow": 4096,
       "maxOutputTokens": 4096,
@@ -993,7 +993,6 @@
       "id": "anthropic/claude-2.1",
       "name": "Claude 2.1",
       "provider": "Anthropic",
-      "category": "text",
       "status": "Legacy / Deprecated",
       "contextWindow": 200000,
       "maxOutputTokens": 4096,
@@ -1010,7 +1009,6 @@
       "id": "google/palm-2-codechat-bison",
       "name": "PaLM 2 CodeChat Bison",
       "provider": "Google",
-      "category": "coding",
       "status": "Legacy / Deprecated",
       "contextWindow": 8192,
       "maxOutputTokens": 1024,
