@@ -1,6 +1,64 @@
 {
-  "lastSynced": "2026-12-19T02:49:01.857Z",
+  "lastSynced": "2026-12-20T02:30:34.488Z",
   "models": [
+    {
+      "id": "prime-intellect/intellect-4",
+      "name": "Prime Intellect: INTELLECT-4",
+      "provider": "Prime-intellect",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 131072,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-19",
+      "docsUrl": "https://openrouter.ai/prime-intellect/intellect-4"
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "provider": "Prime-intellect",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 131072,
+      "freeTierQuota": "Free via OpenRouter / 0 cost per token",
+      "isFree": true,
+      "codingOptimized": false,
+      "capabilities": [
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-19",
+      "docsUrl": "https://openrouter.ai/prime-intellect/intellect-4:free"
+    },
+    {
+      "id": "meta/muse-glimmer-1.5",
+      "name": "Meta: Muse Glimmer 1.5",
+      "provider": "Meta",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 943718,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Vision",
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-18",
+      "docsUrl": "https://openrouter.ai/meta/muse-glimmer-1.5"
+    },
     {
       "id": "~google/gemini-helium-latest",
       "name": "Google: Gemini Helium Latest",
@@ -177,7 +235,7 @@
       "category": "coding",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 393216,
+      "maxOutputTokens": 943718,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": true,
@@ -328,6 +386,26 @@
       ],
       "releaseDate": "2026-12-04",
       "docsUrl": "https://openrouter.ai/qwen/qwen4-35b-a3b"
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:batch",
+      "name": "Qwen: Qwen4 35B A3B (batch)",
+      "provider": "Qwen",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 131072,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Vision",
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-04",
+      "docsUrl": "https://openrouter.ai/qwen/qwen4-35b-a3b:batch"
     },
     {
       "id": "qwen/qwen4-35b-a3b:tee",
@@ -566,7 +644,7 @@
       "category": "text",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 943718,
+      "maxOutputTokens": 64000,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": false,
@@ -741,7 +819,7 @@
       "name": "Mistral: Pixtral Large 2502",
       "provider": "Mistralai",
       "category": "vision",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 128000,
       "maxOutputTokens": 102400,
       "freeTierQuota": "Paid API / provider tier",
@@ -892,86 +970,6 @@
       ],
       "releaseDate": "2026-11-17",
       "docsUrl": "https://openrouter.ai/openai/gpt-6.2-sol-pro"
-    },
-    {
-      "id": "openai/gpt-6.2-sol-pro:batch",
-      "name": "OpenAI: GPT-6.2 Sol Pro (batch)",
-      "provider": "Openai",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 1050000,
-      "maxOutputTokens": 128000,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-17",
-      "docsUrl": "https://openrouter.ai/openai/gpt-6.2-sol-pro:batch"
-    },
-    {
-      "id": "openai/gpt-6.2-sol",
-      "name": "OpenAI: GPT-6.2 Sol",
-      "provider": "Openai",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 1050000,
-      "maxOutputTokens": 128000,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-17",
-      "docsUrl": "https://openrouter.ai/openai/gpt-6.2-sol"
-    },
-    {
-      "id": "openai/gpt-6.2-sol:batch",
-      "name": "OpenAI: GPT-6.2 Sol (batch)",
-      "provider": "Openai",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 1050000,
-      "maxOutputTokens": 128000,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-17",
-      "docsUrl": "https://openrouter.ai/openai/gpt-6.2-sol:batch"
-    },
-    {
-      "id": "tencent/hy4-flash",
-      "name": "Tencent: Hy4 flash",
-      "provider": "Tencent",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 65536,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-16",
-      "docsUrl": "https://openrouter.ai/tencent/hy4-flash"
     },
     {
       "id": "openai/gpt-3.5-turbo-0613",
