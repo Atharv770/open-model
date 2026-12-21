@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-20T02:30:34.488Z",
+  "lastSynced": "2026-12-21T02:49:53.787Z",
   "models": [
     {
       "id": "prime-intellect/intellect-4",
@@ -255,7 +255,7 @@
       "category": "coding",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 384000,
+      "maxOutputTokens": 943718,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": true,
@@ -759,7 +759,7 @@
       "name": "Thinking Machines: Inkling 2 Mini",
       "provider": "Thinkingmachines",
       "category": "text",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 1048576,
       "maxOutputTokens": 65536,
       "freeTierQuota": "Paid API / provider tier",
@@ -779,7 +779,7 @@
       "name": "Thinking Machines: Inkling 2 Mini (TEE)",
       "provider": "Thinkingmachines",
       "category": "text",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 262144,
       "maxOutputTokens": 65536,
       "freeTierQuota": "Paid API / provider tier",
@@ -799,7 +799,7 @@
       "name": "RadixArk: DaisyRose 27B",
       "provider": "Radixark",
       "category": "text",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 262144,
       "maxOutputTokens": 235929,
       "freeTierQuota": "Paid API / provider tier",
