@@ -1,6 +1,84 @@
 {
-  "lastSynced": "2026-12-21T02:49:53.787Z",
+  "lastSynced": "2026-12-22T04:32:00.935Z",
   "models": [
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "provider": "Openai",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1050000,
+      "maxOutputTokens": 128000,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-21",
+      "docsUrl": "https://openrouter.ai/openai/gpt-6.2-cyber"
+    },
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Anthropic: Claude Opus 5.6",
+      "provider": "Anthropic",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Vision",
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-21",
+      "docsUrl": "https://openrouter.ai/anthropic/claude-opus-5.6"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Vision",
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-21",
+      "docsUrl": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
+    },
+    {
+      "id": "subquadratic/subq-savant-1.5",
+      "name": "Subquadratic: SubQ Savant 1.5",
+      "provider": "Subquadratic",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 4194304,
+      "maxOutputTokens": 32768,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Vision",
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-21",
+      "docsUrl": "https://openrouter.ai/subquadratic/subq-savant-1.5"
+    },
     {
       "id": "prime-intellect/intellect-4",
       "name": "Prime Intellect: INTELLECT-4",
@@ -434,7 +512,7 @@
       "category": "text",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 524288,
+      "maxOutputTokens": 943718,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": false,
@@ -624,7 +702,7 @@
       "category": "text",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 693000,
+      "maxOutputTokens": 943718,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": false,
@@ -636,6 +714,26 @@
       ],
       "releaseDate": "2026-11-30",
       "docsUrl": "https://openrouter.ai/~moonshotai/kimi-pro-latest"
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "provider": "~moonshotai",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 943718,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Vision",
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-11-30",
+      "docsUrl": "https://openrouter.ai/~moonshotai/kimi-pro-latest:tee"
     },
     {
       "id": "stepfun/step-5",
@@ -870,106 +968,6 @@
       ],
       "releaseDate": "2026-11-18",
       "docsUrl": "https://openrouter.ai/google/gemini-4-neon:batch"
-    },
-    {
-      "id": "openai/gpt-6.2-astra-pro",
-      "name": "OpenAI: GPT-6.2 Astra Pro",
-      "provider": "Openai",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 1050000,
-      "maxOutputTokens": 128000,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-17",
-      "docsUrl": "https://openrouter.ai/openai/gpt-6.2-astra-pro"
-    },
-    {
-      "id": "openai/gpt-6.2-astra-pro:batch",
-      "name": "OpenAI: GPT-6.2 Astra Pro (batch)",
-      "provider": "Openai",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 1050000,
-      "maxOutputTokens": 128000,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-17",
-      "docsUrl": "https://openrouter.ai/openai/gpt-6.2-astra-pro:batch"
-    },
-    {
-      "id": "openai/gpt-6.2-astra",
-      "name": "OpenAI: GPT-6.2 Astra",
-      "provider": "Openai",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 1050000,
-      "maxOutputTokens": 128000,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-17",
-      "docsUrl": "https://openrouter.ai/openai/gpt-6.2-astra"
-    },
-    {
-      "id": "openai/gpt-6.2-astra:batch",
-      "name": "OpenAI: GPT-6.2 Astra (batch)",
-      "provider": "Openai",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 1050000,
-      "maxOutputTokens": 128000,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-17",
-      "docsUrl": "https://openrouter.ai/openai/gpt-6.2-astra:batch"
-    },
-    {
-      "id": "openai/gpt-6.2-sol-pro",
-      "name": "OpenAI: GPT-6.2 Sol Pro",
-      "provider": "Openai",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 1050000,
-      "maxOutputTokens": 128000,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-17",
-      "docsUrl": "https://openrouter.ai/openai/gpt-6.2-sol-pro"
     },
     {
       "id": "openai/gpt-3.5-turbo-0613",
