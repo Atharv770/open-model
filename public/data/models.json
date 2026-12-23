@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-22T04:32:00.935Z",
+  "lastSynced": "2026-12-23T03:45:35.051Z",
   "models": [
     {
       "id": "openai/gpt-6.2-cyber",
@@ -40,6 +40,26 @@
       "docsUrl": "https://openrouter.ai/anthropic/claude-opus-5.6"
     },
     {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "provider": "Anthropic",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Vision",
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-21",
+      "docsUrl": "https://openrouter.ai/anthropic/claude-opus-5.6:batch"
+    },
+    {
       "id": "anthropic/claude-sonnet-5.6",
       "name": "Anthropic: Claude Sonnet 5.6",
       "provider": "Anthropic",
@@ -58,6 +78,26 @@
       ],
       "releaseDate": "2026-12-21",
       "docsUrl": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "provider": "Anthropic",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Vision",
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-21",
+      "docsUrl": "https://openrouter.ai/anthropic/claude-sonnet-5.6:batch"
     },
     {
       "id": "subquadratic/subq-savant-1.5",
@@ -290,23 +330,6 @@
       "docsUrl": "https://openrouter.ai/juice/juice-1"
     },
     {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "provider": "Scaledown",
-      "category": "text",
-      "status": "New",
-      "contextWindow": 100000,
-      "maxOutputTokens": 90000,
-      "freeTierQuota": "Free via OpenRouter / 0 cost per token",
-      "isFree": true,
-      "codingOptimized": false,
-      "capabilities": [
-        "Tool Calling"
-      ],
-      "releaseDate": "2026-12-15",
-      "docsUrl": "https://openrouter.ai/scaledown/toolcall-fast:free"
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "Deepseek",
@@ -424,6 +447,25 @@
       ],
       "releaseDate": "2026-12-08",
       "docsUrl": "https://openrouter.ai/google/gemini-nano-banana-3"
+    },
+    {
+      "id": "google/gemini-nano-banana-3:batch",
+      "name": "Google: Nano Banana 3 (batch)",
+      "provider": "Google",
+      "category": "image",
+      "status": "New",
+      "contextWindow": 131072,
+      "maxOutputTokens": 65536,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Vision",
+        "Tool Calling",
+        "Reasoning"
+      ],
+      "releaseDate": "2026-12-08",
+      "docsUrl": "https://openrouter.ai/google/gemini-nano-banana-3:batch"
     },
     {
       "id": "meta/muse-ember-1.1",
@@ -928,46 +970,6 @@
       ],
       "releaseDate": "2026-11-20",
       "docsUrl": "https://openrouter.ai/mistralai/pixtral-large-2502"
-    },
-    {
-      "id": "google/gemini-4-neon",
-      "name": "Google: Gemini 4 Neon",
-      "provider": "Google",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 943718,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-18",
-      "docsUrl": "https://openrouter.ai/google/gemini-4-neon"
-    },
-    {
-      "id": "google/gemini-4-neon:batch",
-      "name": "Google: Gemini 4 Neon (batch)",
-      "provider": "Google",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 943718,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-18",
-      "docsUrl": "https://openrouter.ai/google/gemini-4-neon:batch"
     },
     {
       "id": "openai/gpt-3.5-turbo-0613",
