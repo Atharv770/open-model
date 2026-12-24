@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-23T03:45:35.051Z",
+  "lastSynced": "2026-12-24T03:48:59.894Z",
   "models": [
     {
       "id": "openai/gpt-6.2-cyber",
@@ -330,6 +330,23 @@
       "docsUrl": "https://openrouter.ai/juice/juice-1"
     },
     {
+      "id": "scaledown/toolcall-fast",
+      "name": "ScaleDown: Toolcall Fast",
+      "provider": "Scaledown",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 100000,
+      "maxOutputTokens": 90000,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Tool Calling"
+      ],
+      "releaseDate": "2026-12-15",
+      "docsUrl": "https://openrouter.ai/scaledown/toolcall-fast"
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "Deepseek",
@@ -376,7 +393,7 @@
       "category": "coding",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 393216,
+      "maxOutputTokens": 65536,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": true,
@@ -879,7 +896,7 @@
       "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
       "provider": "Xiaomi",
       "category": "text",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 1048576,
       "maxOutputTokens": 32768,
       "freeTierQuota": "Paid API / provider tier",
@@ -953,23 +970,6 @@
       ],
       "releaseDate": "2026-11-21",
       "docsUrl": "https://openrouter.ai/radixark/daisyrose-27b"
-    },
-    {
-      "id": "mistralai/pixtral-large-2502",
-      "name": "Mistral: Pixtral Large 2502",
-      "provider": "Mistralai",
-      "category": "vision",
-      "status": "Active",
-      "contextWindow": 128000,
-      "maxOutputTokens": 102400,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision"
-      ],
-      "releaseDate": "2026-11-20",
-      "docsUrl": "https://openrouter.ai/mistralai/pixtral-large-2502"
     },
     {
       "id": "openai/gpt-3.5-turbo-0613",
