@@ -1,6 +1,26 @@
 {
-  "lastSynced": "2026-12-24T03:48:59.894Z",
+  "lastSynced": "2026-12-25T03:33:37.522Z",
   "models": [
+    {
+      "id": "tencent/hy4.1-flash",
+      "name": "Tencent: Hy4.1 flash",
+      "provider": "Tencent",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 65536,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Vision",
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-24",
+      "docsUrl": "https://openrouter.ai/tencent/hy4.1-flash"
+    },
     {
       "id": "openai/gpt-6.2-cyber",
       "name": "OpenAI: GPT-6.2 Cyber",
@@ -353,7 +373,7 @@
       "category": "coding",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 943718,
+      "maxOutputTokens": 262144,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": true,
@@ -571,7 +591,7 @@
       "category": "text",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 943718,
+      "maxOutputTokens": 524288,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": false,
@@ -858,7 +878,7 @@
       "name": "Upstage: Solar Mini 4.5",
       "provider": "Upstage",
       "category": "text",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 524288,
       "maxOutputTokens": 131072,
       "freeTierQuota": "Paid API / provider tier",
@@ -877,7 +897,7 @@
       "name": "Upstage: Solar Pro 4 Contributor",
       "provider": "Upstage",
       "category": "text",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 524288,
       "maxOutputTokens": 131072,
       "freeTierQuota": "Paid API / provider tier",
@@ -950,26 +970,6 @@
       ],
       "releaseDate": "2026-11-21",
       "docsUrl": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee"
-    },
-    {
-      "id": "radixark/daisyrose-27b",
-      "name": "RadixArk: DaisyRose 27B",
-      "provider": "Radixark",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 262144,
-      "maxOutputTokens": 235929,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-21",
-      "docsUrl": "https://openrouter.ai/radixark/daisyrose-27b"
     },
     {
       "id": "openai/gpt-3.5-turbo-0613",
