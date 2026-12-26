@@ -1,6 +1,26 @@
 {
-  "lastSynced": "2026-12-25T03:33:37.522Z",
+  "lastSynced": "2026-12-26T03:30:42.265Z",
   "models": [
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "provider": "Moonshotai",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 943718,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Vision",
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-25",
+      "docsUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
+    },
     {
       "id": "tencent/hy4.1-flash",
       "name": "Tencent: Hy4.1 flash",
@@ -373,7 +393,7 @@
       "category": "coding",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 262144,
+      "maxOutputTokens": 943718,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": true,
@@ -859,7 +879,7 @@
       "name": "inclusionAI: Ling 3.2 Air",
       "provider": "Inclusionai",
       "category": "text",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 262144,
       "maxOutputTokens": 32768,
       "freeTierQuota": "Paid API / provider tier",
@@ -950,26 +970,6 @@
       ],
       "releaseDate": "2026-11-21",
       "docsUrl": "https://openrouter.ai/thinkingmachines/inkling-2-mini"
-    },
-    {
-      "id": "thinkingmachines/inkling-2-mini:tee",
-      "name": "Thinking Machines: Inkling 2 Mini (TEE)",
-      "provider": "Thinkingmachines",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 262144,
-      "maxOutputTokens": 65536,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-21",
-      "docsUrl": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee"
     },
     {
       "id": "openai/gpt-3.5-turbo-0613",
