@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-26T03:30:42.265Z",
+  "lastSynced": "2026-12-27T02:59:06.677Z",
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -40,6 +40,26 @@
       ],
       "releaseDate": "2026-12-24",
       "docsUrl": "https://openrouter.ai/tencent/hy4.1-flash"
+    },
+    {
+      "id": "tencent/hy4.1-flash:tee",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "provider": "Tencent",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 65536,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Vision",
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-24",
+      "docsUrl": "https://openrouter.ai/tencent/hy4.1-flash:tee"
     },
     {
       "id": "openai/gpt-6.2-cyber",
@@ -821,7 +841,7 @@
       "category": "text",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 943718,
+      "maxOutputTokens": 65535,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": false,
@@ -859,7 +879,7 @@
       "name": "inclusionAI: LingSante 3.1 Air VL",
       "provider": "Inclusionai",
       "category": "vision",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 131072,
       "maxOutputTokens": 32768,
       "freeTierQuota": "Paid API / provider tier",
@@ -950,26 +970,6 @@
       ],
       "releaseDate": "2026-11-23",
       "docsUrl": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd"
-    },
-    {
-      "id": "thinkingmachines/inkling-2-mini",
-      "name": "Thinking Machines: Inkling 2 Mini",
-      "provider": "Thinkingmachines",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 65536,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-21",
-      "docsUrl": "https://openrouter.ai/thinkingmachines/inkling-2-mini"
     },
     {
       "id": "openai/gpt-3.5-turbo-0613",
