@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-27T02:59:06.677Z",
+  "lastSynced": "2026-12-28T03:32:56.714Z",
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -224,7 +224,7 @@
       "category": "text",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 943718,
+      "maxOutputTokens": 65536,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": false,
@@ -236,6 +236,26 @@
       ],
       "releaseDate": "2026-12-18",
       "docsUrl": "https://openrouter.ai/meta/muse-glimmer-1.5"
+    },
+    {
+      "id": "meta/muse-glimmer-1.5:tee",
+      "name": "Meta: Muse Glimmer 1.5 (TEE)",
+      "provider": "Meta",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 65536,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Vision",
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-18",
+      "docsUrl": "https://openrouter.ai/meta/muse-glimmer-1.5:tee"
     },
     {
       "id": "~google/gemini-helium-latest",
@@ -950,26 +970,6 @@
       ],
       "releaseDate": "2026-11-24",
       "docsUrl": "https://openrouter.ai/upstage/solar-pro-4-contributor"
-    },
-    {
-      "id": "xiaomi/mimo-v2.6-flash-mopd",
-      "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
-      "provider": "Xiaomi",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 32768,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Vision",
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-23",
-      "docsUrl": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd"
     },
     {
       "id": "openai/gpt-3.5-turbo-0613",
