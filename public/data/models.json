@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-28T03:32:56.714Z",
+  "lastSynced": "2026-12-29T05:02:41.900Z",
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -224,7 +224,7 @@
       "category": "text",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 65536,
+      "maxOutputTokens": 943718,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": false,
@@ -881,7 +881,7 @@
       "category": "text",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 64000,
+      "maxOutputTokens": 943718,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": false,
