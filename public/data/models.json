@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-29T05:02:41.900Z",
+  "lastSynced": "2026-12-30T03:52:25.806Z",
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -433,7 +433,7 @@
       "category": "coding",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 943718,
+      "maxOutputTokens": 393216,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": true,
