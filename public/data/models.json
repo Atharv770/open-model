@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-31T03:58:35.452Z",
+  "lastSynced": "2027-01-01T04:14:04.679Z",
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -721,11 +721,31 @@
       "docsUrl": "https://openrouter.ai/z-ai/glm-5.4"
     },
     {
+      "id": "z-ai/glm-5.4:tee",
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "provider": "Z-ai",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 262144,
+      "maxOutputTokens": 131072,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [
+        "Vision",
+        "Tool Calling",
+        "Reasoning",
+        "Structured Output"
+      ],
+      "releaseDate": "2026-12-02",
+      "docsUrl": "https://openrouter.ai/z-ai/glm-5.4:tee"
+    },
+    {
       "id": "amazon/ergo-1.0",
       "name": "Amazon Ergo",
       "provider": "Amazon",
       "category": "text",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 1048576,
       "maxOutputTokens": 131072,
       "freeTierQuota": "Paid API / provider tier",
@@ -744,7 +764,7 @@
       "name": "Amazon Ergo (batch)",
       "provider": "Amazon",
       "category": "text",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 1048576,
       "maxOutputTokens": 131072,
       "freeTierQuota": "Paid API / provider tier",
@@ -763,7 +783,7 @@
       "name": "Amazon Ergo (TEE)",
       "provider": "Amazon",
       "category": "text",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 1048576,
       "maxOutputTokens": 131072,
       "freeTierQuota": "Paid API / provider tier",
@@ -782,7 +802,7 @@
       "name": "ScaleDown: Toolcall (free)",
       "provider": "Scaledown",
       "category": "text",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 1000000,
       "maxOutputTokens": 900000,
       "freeTierQuota": "Free via OpenRouter / 0 cost per token",
@@ -951,25 +971,6 @@
       ],
       "releaseDate": "2026-11-24",
       "docsUrl": "https://openrouter.ai/upstage/solar-mini-4-5"
-    },
-    {
-      "id": "upstage/solar-pro-4-contributor",
-      "name": "Upstage: Solar Pro 4 Contributor",
-      "provider": "Upstage",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 524288,
-      "maxOutputTokens": 131072,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-24",
-      "docsUrl": "https://openrouter.ai/upstage/solar-pro-4-contributor"
     },
     {
       "id": "openai/gpt-3.5-turbo-0613",
