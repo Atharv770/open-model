@@ -1,6 +1,21 @@
 {
-  "lastSynced": "2027-01-01T04:14:04.679Z",
+  "lastSynced": "2027-01-02T03:48:57.428Z",
   "models": [
+    {
+      "id": "river/river-1-base",
+      "name": "River: River-1 Base",
+      "provider": "River",
+      "category": "text",
+      "status": "New",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 131072,
+      "freeTierQuota": "Paid API / provider tier",
+      "isFree": false,
+      "codingOptimized": false,
+      "capabilities": [],
+      "releaseDate": "2027-01-01",
+      "docsUrl": "https://openrouter.ai/river/river-1-base"
+    },
     {
       "id": "moonshotai/kimi-k3.2-flash",
       "name": "MoonshotAI: Kimi K3.2 Flash",
@@ -571,7 +586,7 @@
       "category": "text",
       "status": "New",
       "contextWindow": 1048576,
-      "maxOutputTokens": 943718,
+      "maxOutputTokens": 524288,
       "freeTierQuota": "Paid API / provider tier",
       "isFree": false,
       "codingOptimized": false,
@@ -669,7 +684,7 @@
       "name": "Recursive: Flint Latest (free)",
       "provider": "~recursive",
       "category": "text",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 262144,
       "maxOutputTokens": 235929,
       "freeTierQuota": "Free via OpenRouter / 0 cost per token",
@@ -687,7 +702,7 @@
       "name": "Recursive: Flint 1.1 (free)",
       "provider": "Recursive",
       "category": "text",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 262144,
       "maxOutputTokens": 235929,
       "freeTierQuota": "Free via OpenRouter / 0 cost per token",
@@ -705,7 +720,7 @@
       "name": "Z.ai: GLM 5.4",
       "provider": "Z-ai",
       "category": "text",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 1048576,
       "maxOutputTokens": 943718,
       "freeTierQuota": "Paid API / provider tier",
@@ -725,7 +740,7 @@
       "name": "Z.ai: GLM 5.4 (TEE)",
       "provider": "Z-ai",
       "category": "text",
-      "status": "New",
+      "status": "Active",
       "contextWindow": 262144,
       "maxOutputTokens": 131072,
       "freeTierQuota": "Paid API / provider tier",
@@ -952,25 +967,6 @@
       ],
       "releaseDate": "2026-11-25",
       "docsUrl": "https://openrouter.ai/inclusionai/ling-3.2-air"
-    },
-    {
-      "id": "upstage/solar-mini-4-5",
-      "name": "Upstage: Solar Mini 4.5",
-      "provider": "Upstage",
-      "category": "text",
-      "status": "Active",
-      "contextWindow": 524288,
-      "maxOutputTokens": 131072,
-      "freeTierQuota": "Paid API / provider tier",
-      "isFree": false,
-      "codingOptimized": false,
-      "capabilities": [
-        "Tool Calling",
-        "Reasoning",
-        "Structured Output"
-      ],
-      "releaseDate": "2026-11-24",
-      "docsUrl": "https://openrouter.ai/upstage/solar-mini-4-5"
     },
     {
       "id": "openai/gpt-3.5-turbo-0613",
